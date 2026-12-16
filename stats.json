@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-16T01:11:43.334Z",
+  "updated": "2026-12-16T15:58:46.354Z",
   "username": "nalvarez_varona01",
-  "followers": 5418,
+  "followers": 5420,
   "posts": 107,
   "growth": {
     "pct": 2.4,
@@ -222,12 +222,12 @@
     },
     {
       "d": "2026-12-16",
-      "v": 5418
+      "v": 5420
     }
   ],
-  "reach30": 5191,
-  "interactions30": 244,
-  "engaged30": 152,
+  "reach30": 5229,
+  "interactions30": 252,
+  "engaged30": 154,
   "engagement": {
     "rate": 16.4,
     "posts": 12,
