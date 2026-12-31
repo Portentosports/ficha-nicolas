@@ -1,10 +1,10 @@
 {
-  "updated": "2026-12-30T12:50:55.978Z",
+  "updated": "2026-12-31T13:07:15.074Z",
   "username": "nalvarez_varona01",
-  "followers": 5418,
+  "followers": 5417,
   "posts": 108,
   "growth": {
-    "pct": 2.4,
+    "pct": 2.3,
     "label": "desde octubre de 2026"
   },
   "history": [
@@ -279,24 +279,28 @@
     {
       "d": "2026-12-30",
       "v": 5418
+    },
+    {
+      "d": "2026-12-31",
+      "v": 5417
     }
   ],
-  "reach30": 6745,
-  "interactions30": 548,
-  "engaged30": 355,
+  "reach30": 7126,
+  "interactions30": 590,
+  "engaged30": 384,
   "engagement": {
     "rate": 16.9,
     "posts": 12,
     "lastPost": {
-      "interactions": 313,
-      "rate": 5.8,
+      "interactions": 351,
+      "rate": 6.5,
       "date": "2026-12-29T17:32:14+0000"
     }
   },
   "demographics": {
     "gender": {
-      "male": 74.3,
-      "female": 25.7
+      "male": 74.4,
+      "female": 25.6
     },
     "age": [
       [
@@ -305,7 +309,7 @@
       ],
       [
         "18-24",
-        19.6
+        19.7
       ],
       [
         "25-34",
@@ -327,7 +331,7 @@
     "countries": [
       [
         "ES",
-        63.2
+        63.3
       ],
       [
         "BR",
